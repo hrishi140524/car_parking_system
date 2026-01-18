@@ -1,0 +1,170 @@
+[
+  {
+    "id": 0,
+    "title": "Two-Wheeler Parking System",
+    "shortDescription": "Space-efficient parking solutions designed specifically for two-wheelers.",
+    "description": "Two-Wheeler Parking Systems are engineered to address high-density parking challenges in urban India. These systems provide organized, secure, and scalable parking for scooters and motorcycles in residential complexes, metro stations, commercial buildings, and public infrastructure projects.",
+    "image": "assets/images/products/twowheeler-main.jpg",
+    "subProducts": [
+      {
+        "id": 1,
+        "title": "Ground Mounted Two-Wheeler Parking",
+        "image": "assets/images/products/twowheeler-ground.jpg",
+        "description": "Simple and economical ground-mounted parking stands designed for organized and easy parking of two-wheelers."
+      },
+      {
+        "id": 2,
+        "title": "Vertical Two-Wheeler Parking System",
+        "image": "assets/images/products/twowheeler-vertical.jpg",
+        "description": "Vertical stacking solution that increases parking capacity by utilizing height while maintaining user convenience."
+      },
+      {
+        "id": 3,
+        "title": "Semi-Automated Two-Wheeler Parking",
+        "image": "assets/images/products/twowheeler-semi-auto.jpg",
+        "description": "Mechanized system with assisted lifting and placement of two-wheelers, offering improved capacity and safety."
+      },
+      {
+        "id": 4,
+        "title": "Customized Two-Wheeler Parking Solutions",
+        "image": "assets/images/products/twowheeler-custom.jpg",
+        "description": "Custom-designed two-wheeler parking systems tailored to site-specific requirements, capacity needs, and user flow."
+      }
+    ]
+  },
+  {
+    "id": 1,
+    "title": "PitPark System",
+    "shortDescription": "Multi-level parking system with only vertical motion; requires a pit.",
+    "description": "PitPark models are multilevel parking systems with vertical motion powered by hydraulic cylinders. PitPark systems require an installation pit and minimal foundation but need proper drainage arrangements. These are available in various dimensions to suit requirements.",
+    "image": "assets/images/products/pitpark-main.jpg",
+    "subProducts": [
+      {
+        "id": 101,
+        "title": "2IP",
+        "image": "assets/images/products/pitpark-2ip.jpg",
+        "description": "Two interconnected platforms move vertically together. One vehicle is parked at ground level while the other is parked in the pit."
+      },
+      {
+        "id": 102,
+        "title": "2DP",
+        "image": "assets/images/products/pitpark-2dp.jpg",
+        "description": "Two dependent platforms that move together vertically, requiring coordinated vehicle retrieval."
+      },
+      {
+        "id": 103,
+        "title": "3DP",
+        "image": "assets/images/products/pitpark-3dp.jpg",
+        "description": "Three dependent platforms arranged vertically for compact multilevel parking."
+      },
+      {
+        "id": 104,
+        "title": "4DP",
+        "image": "assets/images/products/pitpark-4dp.jpg",
+        "description": "Four dependent platforms arranged in paired groups for higher parking capacity."
+      },
+      {
+        "id": 105,
+        "title": "3IP",
+        "image": "assets/images/products/pitpark-3ip.jpg",
+        "description": "Three interconnected platforms driven vertically for efficient space utilization."
+      },
+      {
+        "id": 106,
+        "title": "3RP",
+        "image": "assets/images/products/pitpark-3rp.jpg",
+        "description": "Three platforms arranged with coordinated vertical movement for optimized parking."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "StackPark System",
+    "shortDescription": "Multilevel parking system with only vertical motion; no pit needed.",
+    "description": "StackPark is a multilevel system with vertical motion driven by hydraulic cylinders. It requires minimal foundation and no pit, making installation faster and cost-effective.",
+    "image": "assets/images/products/stackpark-main.jpg",
+    "subProducts": [
+      {
+        "id": 201,
+        "title": "2DS",
+        "image": "assets/images/products/stackpark-2ds.jpg",
+        "description": "Two-level dependent stack parking with one vehicle at ground and one above."
+      },
+      {
+        "id": 202,
+        "title": "3DS",
+        "image": "assets/images/products/stackpark-3ds.jpg",
+        "description": "Three-level dependent stack parking offering increased capacity."
+      },
+      {
+        "id": 203,
+        "title": "Incline",
+        "image": "assets/images/products/stackpark-incline.jpg",
+        "description": "Inclined platform system that reduces structural height requirements."
+      },
+      {
+        "id": 204,
+        "title": "Cantilever",
+        "image": "assets/images/products/stackpark-cantilever.jpg",
+        "description": "Cantilever design with side-mounted columns for better accessibility."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "PuzzlePark System",
+    "shortDescription": "Multilevel system with both horizontal and vertical motion.",
+    "description": "PuzzlePark combines horizontal and vertical platform movements to optimize parking density. Platforms move hydraulically and require one empty space for puzzle operation.",
+    "image": "assets/images/products/puzzlepark-main.jpg",
+    "subProducts": [
+      {
+        "id": 301,
+        "title": "2IC",
+        "image": "assets/images/products/puzzlepark-2ic.jpg",
+        "description": "Two-level system with horizontal and vertical movement delivering cars at entry level."
+      },
+      {
+        "id": 302,
+        "title": "2HC",
+        "image": "assets/images/products/puzzlepark-2hc.jpg",
+        "description": "Two-level puzzle system with pit-supported vertical movement."
+      },
+      {
+        "id": 303,
+        "title": "3IC",
+        "image": "assets/images/products/puzzlepark-3ic.jpg",
+        "description": "Three-level puzzle parking with entry, upper, and pit levels."
+      },
+      {
+        "id": 304,
+        "title": "3RC",
+        "image": "assets/images/products/puzzlepark-3rc.jpg",
+        "description": "Three-level system with middle and lower vertical movement for efficient layouts."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "AssistPark System",
+    "shortDescription": "Mechanized platform systems for parking assistance.",
+    "description": "AssistPark systems support vehicle maneuvering and increase parking capacity where independent parking assistance is required.",
+    "image": "assets/images/products/assistpark-main.jpg",
+    "subProducts": []
+  },
+  {
+    "id": 5,
+    "title": "HidePark System",
+    "shortDescription": "Hydraulic parking system designed to stay hidden when not in use.",
+    "description": "HidePark systems are pit-based hydraulic parking solutions ideal for villas, bungalows, and garden parking where aesthetics are important.",
+    "image": "assets/images/products/hidepark-main.jpg",
+    "subProducts": []
+  },
+  {
+    "id": 6,
+    "title": "VertiPark System",
+    "shortDescription": "Traction-based vertical and horizontal parking system.",
+    "description": "VertiPark systems use traction mechanisms to move vehicles vertically and horizontally, enabling high-capacity parking for commercial developments.",
+    "image": "assets/images/products/vertipark-main.jpg",
+    "subProducts": []
+  }
+]

@@ -1,0 +1,115 @@
+/* ================================
+   FOOTER – PROFESSIONAL & RESPONSIVE
+================================ */
+
+.footer {
+    background: linear-gradient(180deg, #0e0e0e 0%, #111 100%);
+    color: #cfcfcf;
+    padding: 50px 0 25px;
+    font-size: 14px;
+  }
+  
+  /* Footer Titles */
+  .footer-title {
+    color: #ffffff;
+    font-weight: 600;
+    margin-bottom: 14px;
+    font-size: 15px;
+    letter-spacing: 0.5px;
+    position: relative;
+  }
+  
+  .footer-title::after {
+    content: "";
+    display: block;
+    width: 36px;
+    height: 2px;
+    background: #dc3545;
+    margin-top: 6px;
+  }
+  
+  /* Footer Text */
+  .footer-text {
+    margin-bottom: 6px;
+    line-height: 1.7;
+    color: #cfcfcf;
+  }
+  
+  /* Footer Links */
+  .footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .footer-links li {
+    margin-bottom: 8px;
+  }
+  
+  .footer-links a {
+    color: #cfcfcf;
+    text-decoration: none;
+    position: relative;
+    transition: all 0.3s ease;
+  }
+  
+  .footer-links a:hover {
+    color: #dc3545;
+  }
+  
+  /* Bottom Section */
+  .footer-bottom {
+    border-top: 1px solid #2a2a2a;
+    margin-top: 30px;
+    padding-top: 15px;
+    text-align: center;
+    font-size: 13px;
+    color: #9a9a9a;
+  }
+  
+  /* Column hover polish */
+  .footer .col-md-3,
+  .footer .col-md-4 {
+    transition: transform 0.3s ease;
+  }
+  
+  .footer .col-md-3:hover,
+  .footer .col-md-4:hover {
+    transform: translateY(-4px);
+  }
+  
+  /* ================================
+     RESPONSIVE FIXES
+  ================================ */
+  
+  @media (max-width: 991px) {
+    .footer {
+      padding: 40px 0 20px;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .footer {
+      text-align: center;
+    }
+  
+    .footer-title::after {
+      margin-left: auto;
+      margin-right: auto;
+    }
+  
+    .footer-links li {
+      margin-bottom: 10px;
+    }
+  }
+  
+  @media (max-width: 576px) {
+    .footer {
+      font-size: 13px;
+    }
+  
+    .footer-bottom {
+      font-size: 12px;
+    }
+  }
+  

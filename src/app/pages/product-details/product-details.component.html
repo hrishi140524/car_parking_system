@@ -1,0 +1,35 @@
+<div *ngIf="product" class="container py-5">
+
+    <!-- Product Info -->
+    <h2 class="fw-bold mb-3">{{ product.title }}</h2>
+    <p class="text-muted">{{ product.shortDescription }}</p>
+    <p>{{ product.description }}</p>
+  
+    <!-- Sub Products Heading -->
+    <h4 class="mt-5 mb-4">Sub Products</h4>
+  
+    <!-- Sub Products Grid -->
+    <div class="row g-4" *ngIf="product.subProducts?.length > 0">
+      <div
+        class="col-md-4"
+        *ngFor="let sub of product.subProducts">
+  
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h6 class="fw-bold">{{ sub.title }}</h6>
+            <p class="small text-muted">{{ sub.description }}</p>
+          </div>
+        </div>
+  
+      </div>
+    </div>
+  
+    <!-- No Sub Products Message -->
+    <div *ngIf="product.subProducts?.length === 0" class="mt-4">
+      <p class="text-muted">
+        This product does not have sub-variants.
+      </p>
+    </div>
+  
+  </div>
+  

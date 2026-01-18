@@ -1,0 +1,353 @@
+<section class="dashboard-hero">
+
+    <div id="heroCarousel"
+         class="carousel slide"
+         data-bs-ride="carousel"
+         data-bs-interval="4000">
+  
+      <div class="carousel-inner">
+  
+        <div class="carousel-item active">
+          <img src="images/dash_image2.jpg" class="hero-img" alt="Parking 1">
+        </div>
+  
+        <div class="carousel-item">
+          <img src="images/dash_image3.jpg" class="hero-img" alt="Parking 2">
+        </div>
+  
+        <div class="carousel-item">
+          <img src="images/dash_image4.jpg" class="hero-img" alt="Parking 3">
+        </div>
+  
+        <div class="carousel-item">
+          <img src="images/dash_image_5.jpg" class="hero-img" alt="Parking 4">
+        </div>
+  
+        <div class="carousel-item">
+          <img src="images/dash_image_6.jpg" class="hero-img" alt="Parking 5">
+        </div>
+
+        <div class="carousel-item">
+          <img src="images/Dash_image7.jpg" class="hero-img" alt="Parking 6">
+        </div>
+        <div class="carousel-item">
+          <img src="images/dash_image1.jpg" class="hero-img" alt="Parking 7">
+        </div>
+  
+      </div>
+    </div>
+  
+    <!-- FIXED TEXT -->
+    <div class="hero-text">
+      <h1>Smart Car Parking Systems</h1>
+      <p [style.opacity]="opacity" [style.color]="currentColor">{{ currentSubtitle }}</p>
+    </div>
+  
+  </section>
+  <section class="about-section" *ngIf="aboutData">
+    <div class="container">
+      <div class="row align-items-center">
+  
+        <!-- LEFT TEXT -->
+        <div class="col-md-6">
+          <h6 class="section-title">{{ aboutData.title }}</h6>
+          <h2 class="section-heading">{{ aboutData.heading }}</h2>
+  
+          <p *ngFor="let para of aboutData.description">
+            {{ para }}
+          </p>
+        </div>
+  
+        <!-- RIGHT IMAGE -->
+        <div class="col-md-6 text-center">
+          <img [src]="aboutData.image" class="about-img" alt="About Parking">
+        </div>
+  
+      </div>
+    </div>
+  </section>
+  <section class="products-section py-5">
+    <div class="container">
+      <h2 class="text-center fw-bold mb-5">Our Products</h2>
+  
+      <div class="row g-4">
+        <div class="col-md-4" *ngFor="let product of products">
+          <div class="card h-100 shadow-sm">
+            <!-- <img [src]="product.image" class="card-img-top" alt=""> -->
+            <div class="card-body">
+              <h5 class="card-title">{{ product.title }}</h5>
+              <p class="card-text">{{ product.description }}</p>
+              <p class="card-text">{{ product.shortDescription }}</p>
+              <p class="card-text">{{ product.features }}</p>
+              <p class="card-text">{{ product.capacity }}</p>
+              <p class="card-text">{{ product.application }}</p>
+              <button class="btn btn-primary btn-sm" [routerLink]="['/product-details', product.id]">View Details</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <section class="trust-section py-5 bg-light">
+    <div class="container">
+  
+      <!-- Section Heading -->
+      <div class="text-center mb-5">
+        <span class="section-badge">TRUST & QUALITY</span>
+        <h2 class="fw-bold mt-2">Why Clients Trust Us</h2>
+        <p class="text-muted mt-3">
+          Proven engineering expertise, reliable support, and satisfied clients
+          across India.
+        </p>
+      </div>
+  
+      <div class="row g-5 align-items-stretch">
+  
+        <!-- WHY CHOOSE US -->
+        <div class="col-md-6">
+          <div class="why-box h-100">
+            <h4 class="fw-bold mb-4">Why Choose Us</h4>
+  
+            <div
+              class="why-item"
+              *ngFor="let item of whyChooseUs">
+              <h6 class="fw-bold mb-1">{{ item.title }}</h6>
+              <p class="text-muted small mb-0">
+                {{ item.description }}
+              </p>
+            </div>
+          </div>
+        </div>
+  
+        <!-- TESTIMONIALS -->
+        <!-- TESTIMONIALS -->
+<div class="col-md-6">
+  <div class="testimonial-box h-100 d-flex flex-column">
+
+    <h4 class="fw-bold mb-4">Client Feedback</h4>
+
+    <div
+      class="testimonial-card mb-3"
+      *ngFor="let t of visibleTestimonials">
+
+      <p class="testimonial-text">
+        “{{ t.feedback }}”
+      </p>
+
+      <div class="testimonial-footer">
+        <div>
+          <h6 class="mb-0 fw-bold">{{ t.name }}</h6>
+          <small class="text-muted">{{ t.location }}</small>
+        </div>
+
+        <span class="rating">
+          ⭐ {{ t.rating }}/5
+        </span>
+      </div>
+    </div>
+
+    <!-- TRUST SUMMARY (NEW CONTENT) -->
+    <div class="trust-summary mt-auto pt-4">
+      <div class="row text-center">
+        <div class="col-4">
+          <h4 class="fw-bold">5+</h4>
+          <small>Years Experience</small>
+        </div>
+        <div class="col-4">
+          <h4 class="fw-bold">100+</h4>
+          <small>Installations</small>
+        </div>
+        <div class="col-4">
+          <h4 class="fw-bold">98%</h4>
+          <small>Client Satisfaction</small>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+  
+      </div>
+    </div>
+  </section>
+  
+  
+
+  <section class="enquiry-section py-5">
+    <div class="container">
+      <div class="row align-items-center g-5">
+  
+        <!-- Left Content -->
+        <div class="col-md-5">
+          <span class="section-badge">CONTACT US</span>
+  
+          <h2 class="fw-bold mt-3">
+            Get in Touch With Our Experts
+          </h2>
+  
+          <p class="text-muted mt-3">
+            Looking for reliable parking automation solutions?
+            Share your requirement and our engineers will assist you within 24 hours.
+          </p>
+  
+          <ul class="enquiry-points mt-4">
+            <li>✔ Tailored parking system solutions</li>
+            <li>✔ Certified technical support</li>
+            <li>✔ Quick response & transparent pricing</li>
+            <li>✔ Annual Maintenance Contract available</li>
+          </ul>
+  
+          <div class="contact-quick mt-4">
+            <a [href]="'tel:' + enquiryDetails.phone">
+              📞 Call Now
+            </a>
+            <a (click)="sendWhatsApp()">
+              💬 WhatsApp
+            </a>
+            <a (click)="sendEmail()">
+              📧 Email
+            </a>
+          </div>
+        </div>
+  
+        <!-- Enquiry Form -->
+        <div class="col-md-7">
+          <div class="enquiry-card">
+  
+            <h4 class="fw-bold mb-4 text-center">
+              Request a Callback
+            </h4>
+  
+            <form (ngSubmit)="sendEnquiry()" #enquiryFormRef="ngForm">
+  
+              <input
+                type="text"
+                class="form-control"
+                placeholder="Your Name"
+                [(ngModel)]="enquiryForm.name"
+                name="name"
+                required
+              />
+  
+              <input
+                type="tel"
+                class="form-control"
+                placeholder="Phone Number"
+                [(ngModel)]="enquiryForm.phone"
+                name="phone"
+                required
+              />
+  
+              <textarea
+                class="form-control"
+                rows="4"
+                placeholder="Your Message"
+                [(ngModel)]="enquiryForm.message"
+                name="message"
+              ></textarea>
+  
+              <button
+                class="btn btn-danger w-100 mt-3"
+                [disabled]="!enquiryFormRef.valid">
+                Send Enquiry
+              </button>
+  
+              <p class="form-note mt-3 text-center">
+                We respect your privacy. No spam.
+              </p>
+  
+            </form>
+          </div>
+        </div>
+  
+      </div>
+    </div>
+  </section>
+  <section class="amc-section py-5">
+    <div class="container">
+  
+      <!-- Heading -->
+      <div class="text-center mb-5">
+        <span class="section-badge">SUPPORT & SERVICE</span>
+        <h2 class="fw-bold mt-2">Annual Maintenance Contract (AMC)</h2>
+        <p class="text-muted mt-3">
+          Ensure uninterrupted performance, safety, and long life of your
+          parking systems with our comprehensive Annual Maintenance Contracts.
+        </p>
+      </div>
+  
+      <!-- AMC Description -->
+      <div class="row justify-content-center mb-5">
+        <div class="col-md-10 text-center">
+          <p class="text-muted">
+            Our AMC plans are designed to minimize downtime, improve system
+            reliability, and provide peace of mind through regular inspections,
+            preventive maintenance, and expert technical support.
+          </p>
+        </div>
+      </div>
+  
+      <!-- AMC Cards -->
+      <div class="row g-4">
+  
+        <!-- Basic -->
+        <div class="col-md-4">
+          <div class="amc-card">
+            <h5 class="fw-bold">Basic AMC</h5>
+            <p class="text-muted">For small installations</p>
+  
+            <ul>
+              <li>✔ Preventive maintenance</li>
+              <li>✔ Quarterly inspection</li>
+              <li>✔ Telephonic support</li>
+            </ul>
+          </div>
+        </div>
+  
+        <!-- Standard -->
+        <div class="col-md-4">
+          <div class="amc-card highlight">
+            <span class="badge bg-danger mb-2">Most Preferred</span>
+            <h5 class="fw-bold mt-2">Standard AMC</h5>
+            <p class="text-muted">Balanced performance & support</p>
+  
+            <ul>
+              <li>✔ Preventive + breakdown support</li>
+              <li>✔ Priority service response</li>
+              <li>✔ Genuine spare parts</li>
+              <li>✔ Quarterly health reports</li>
+            </ul>
+          </div>
+        </div>
+  
+        <!-- Premium -->
+        <div class="col-md-4">
+          <div class="amc-card">
+            <h5 class="fw-bold">Premium AMC</h5>
+            <p class="text-muted">For large & critical systems</p>
+  
+            <ul>
+              <li>✔ 24/7 emergency support</li>
+              <li>✔ Dedicated service engineer</li>
+              <li>✔ On-site emergency visits</li>
+              <li>✔ System optimization audits</li>
+            </ul>
+          </div>
+        </div>
+  
+      </div>
+  
+      <!-- CTA -->
+      <div class="text-center mt-5">
+        <button class="btn btn-danger btn-lg" (click)="sendWhatsApp()">
+          Enquire AMC Plans
+        </button>
+      </div>
+  
+    </div>
+  </section>
+  
+
+  
