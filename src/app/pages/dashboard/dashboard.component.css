@@ -63,6 +63,31 @@
   .hero-text p {
     font-size: 18px;
   }
+  /* About Us Section */
+  .section-heading {
+    font-size: 28px;
+  }
+
+  .about-section p {
+    max-width: 100%;
+  }
+  /* Products Section */
+  .products-section .section-heading {
+    font-size: 28px;
+  }
+  /* Why Choose Us Section */
+  .why-choose-us .section-heading {
+    font-size: 28px;
+  }
+  /* Products Section */
+  .product-slide {
+    flex: 0 0 50%;
+  }
+  .section-badge {
+    display: block;
+    margin-bottom: 0.5rem; /* optional spacing */
+  }
+  /* Why Choose Us Section */
 }
 
 /* Mobile */
@@ -84,6 +109,61 @@
     font-size: 16px;
     margin-top: 8px;
   }
+  /* About Us Section */
+  .about-section {
+    padding: 70px 0;
+  }
+
+  .section-header {
+    text-align: center;
+  }
+
+  .section-line {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .section-heading {
+    font-size: 24px;
+  }
+  /* Products Section */
+  .products-section .section-header {
+    text-align: center;
+  }
+
+  .products-section .section-line {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .product-card img {
+    height: 180px;
+  }
+  /* Products Section */
+  .products-section .section-heading {
+    font-size: 24px;
+  }
+  /* Why Choose Us Section */
+  .why-choose-us .section-heading {
+    font-size: 24px;
+  }
+  /* Products Section */
+  .why-choose-us .section-header {
+    text-align: center;
+  }
+
+  .why-choose-us .section-line {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .why-card {
+    padding: 22px;
+  }
+  /* Why Choose Us Section */
+  .why-choose-us .section-heading {
+    font-size: 22px;
+  }
 }
 
 /* Small Mobile */
@@ -100,84 +180,203 @@
     font-size: 14px;
     letter-spacing: 0.3px;
   }
+  /* About Us Section */
+  .about-section {
+    padding: 80px 0;
+  }
+
+  .section-heading {
+    font-size: 22px;
+  }
+  /* Products Section */
+  .products-section {
+    padding: 80px 0;
+  }
+
+  .products-section .section-heading {
+    font-size: 22px;
+  }
+
+  .product-card img {
+    height: 180px;
+  }
+  /* Products Section */
+  .products-section .section-heading {
+    font-size: 22px;
+  }
+  /* Why Choose Us Section */
+  .why-choose-us .section-heading {
+    font-size: 22px;
+  }
+  /* Why Choose Us Section */
+  .why-choose-us .section-heading {
+    font-size: 22px;
+  }
 }
 
 
   /* About Us Section */
   
   .about-section {
-    padding: 80px 0;
+    padding: 90px 0;
     background: #f8f9fa;
   }
   
-  .section-title {
-    color: #d32f2f;
-    font-weight: 700;
-    letter-spacing: 1px;
-    margin-bottom: 10px;
+  /* Header wrapper */
+  .section-header {
+    max-width: 750px;
   }
   
-  .section-heading {
-    font-size: 32px;
+  /* ABOUT US label */
+  .section-label {
+    display: block;
+    font-size: 13px;
     font-weight: 700;
+    letter-spacing: 2px;
+    color: #d32f2f;
+    margin-bottom: 8px;
+  }
+  
+  /* Red line BELOW ABOUT US */
+  .section-line {
+    width: 70px;
+    height: 3px;
+    background-color: #d32f2f;
     margin-bottom: 20px;
   }
   
+  /* Main heading */
+  .section-heading {
+    font-size: 34px;
+    font-weight: 700;
+    color: #1a1a1a;
+    line-height: 1.3;
+  }
+  
+  /* Paragraph text */
   .about-section p {
+    font-size: 16px;
     color: #444;
-    line-height: 1.7;
+    line-height: 1.8;
     margin-bottom: 15px;
+    max-width: 560px;
   }
   
+  /* Image */
   .about-img {
-    max-width: 100%;
-    border-radius: 8px;
-    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
-  }
-
-  .product-card img {
-    height: 200px;
-    object-fit: cover;
-  }
-  
-  .product-card ul {
-    margin-bottom: 10px;
-  }
-  
-  .product-card {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 12px 28px rgba(0,0,0,0.15);
     transition: transform 0.3s ease, box-shadow 0.3s ease;
   }
   
-  .product-card:hover {
-    transform: translateY(-6px);
-    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+  .about-img:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 18px 38px rgba(0,0,0,0.18);
   }
 
-  /* Why Choose Us Section */
-  .why-choose-us {
-    background-color: #f8f9fa;
-  }
-  
-  .why-card {
-    background: #ffffff;
-    padding: 25px;
-    border-radius: 12px;
-    box-shadow: 0 6px 18px rgba(0,0,0,0.06);
-    transition: transform 0.3s ease;
-  }
-  
-  .why-card:hover {
-    transform: translateY(-5px);
-  }
-  
-  .why-card h5 {
-    color: #1a1a1a;
-  }
-  
-  .why-card p {
-    font-size: 15px;
-    line-height: 1.6;
-  }
+  /* ================= PRODUCTS SECTION ================= */
+
+ 
+.products-section {
+  background: #f8f9fa;
+}
+
+/* Card Container */
+.product-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 26px;
+  height: 100%;
+  cursor: pointer;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+/* Hover Effect */
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.14);
+}
+
+/* Title */
+.product-title {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: #1a1a1a;
+  transition: color 0.3s ease;
+}
+
+/* Hover title highlight */
+.product-card:hover .product-title {
+  color: #dc3545;
+}
+
+/* Description */
+.product-text {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #555;
+}
+
+/* Meta Info */
+.product-meta {
+  list-style: none;
+  padding: 0;
+  margin-top: 18px;
+}
+
+.product-meta li {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 6px;
+}
+
+/* Section Heading Alignment */
+.products-section .section-heading {
+  position: relative;
+  display: inline-block;
+}
+.section-heading {
+  display: inline-block;
+}
+
+.products-section .section-heading::after {
+  content: "";
+  width: 70px;
+  height: 3px;
+  background: #dc3545;
+  display: block;
+  margin: 10px auto 0;
+} 
+
+
+/* ================= WHY CHOOSE US – HEADING POLISH ================= */
+
+.why-choose-us .section-header {
+  max-width: 760px;
+  margin-bottom: 40px;
+}
+
+/* Card spacing polish */
+.why-card {
+  height: 100%;
+}
+
+/* Title inside card */
+.why-card h5 {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+/* Icon or number support (optional future-safe) */
+.why-card .icon {
+  font-size: 32px;
+  color: #d32f2f;
+  margin-bottom: 12px;
+}
+
 
   /* AMC Section */
   .amc-section {
